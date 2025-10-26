@@ -24,8 +24,9 @@
     "prettier": "^3.6.2"
   },
   "lint-staged": {
-    "*.{js,mjs,cjs}": "eslint"
-
+    "src/**/*.{js,mjs,cjs}":[ "eslint",
+    "prettier --write"
+]
 
   }
 }
